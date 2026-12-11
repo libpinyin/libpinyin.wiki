@@ -6,6 +6,8 @@ h2. Content
 
 [[libpinyin Internal|libpinyin-Internal]]
 
+[[TODO List for contributors|TODO-List-for-contributors]]
+
 [[libpinyin TODOs|libpinyin-TODOs]]
 
 [[Pinyin Parser Survey|Pinyin-Parser-Survey]]
